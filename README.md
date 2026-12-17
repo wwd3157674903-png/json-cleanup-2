@@ -1,19 +1,15 @@
-# JSON Cleanup
+# json-cleanup-2
 
-A small Python program for the JSON Cleanup Sprint bounty.
+[![make.fun · u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
+[![rank](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/wwd3157674903-png/json-cleanup-2/rank.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
+[![reward](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/wwd3157674903-png/json-cleanup-2/reward.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
 
-It reads a JSON array of records from stdin, keeps the first record
-for each id, sorts the survivors by ascending numeric id, and writes
-the resulting JSON array to stdout with every field preserved.
+JSON cleanup program: reads a JSON array of records from stdin, keeps the first record for each id, sorts survivors by ascending numeric id, and writes the JSON array to stdout with every field preserved.
 
-## Usage
+## Run it
 
-    echo '[{"id":2,"name":"b"},{"id":1,"name":"a"},{"id":2,"name":"dup"}]' | python3 main.py
+echo '[{"id":2,"name":"b"},{"id":1,"name":"a"},{"id":2,"name":"dup"}]' | python3 main.py
 
-Output:
+---
 
-    [{"id":1,"name":"a"},{"id":2,"name":"b"}]
-
-## License
-
-MIT
+Entered on [make.fun](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
